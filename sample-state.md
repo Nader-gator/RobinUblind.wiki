@@ -60,7 +60,7 @@
   errors: {
     login: [
       "Incorrect username/password combination"],
-    purchase: ["insuffient funds"],
+    purchase: ["insufficient funds"],
     sale: ["not enough shares to sell"]
       },
   session: { currentUserId: 25}
