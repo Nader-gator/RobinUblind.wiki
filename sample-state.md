@@ -20,7 +20,7 @@
         companyName: "Microsoft"
       }
     }
-    users: {
+    user: {
       1: {
         id: 1,
         email: "nader.arb72@gmail.com",
