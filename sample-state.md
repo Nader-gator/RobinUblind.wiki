@@ -1,6 +1,8 @@
-# Sample State
+#
+Sample State
 
-```js
+  ``
+`js
 {
   entities: {
     stocks:{
@@ -20,36 +22,29 @@
         companyName: "Microsoft"
       }
     }
-    user: {
-      1: {
+    user:{
         id: 1,
         email: "nader.arb72@gmail.com",
-        watchlist: {
-          1,
-          3
-        },
         bankroll: 14823,
-        purchaseHistory: {
-          2: {
-            stockID: 2,
-            purchasePrice: 800,
-            numberOfShares: 150,
-            purchaseDate: "02/05/2014",
-            sellDate: NULL
-          }
-        }
-      },
-      2: {
-        id: 2,
-        email: "nader.arb93@gmail.com",
-        watchlist: {
-          2
         },
-        bankroll: 54
-      }
-    },
-
-  },
+    purchaseHistory: 
+      1.{
+        stockID: 2,
+        purchasePrice: 800,
+        numberOfShares: 150,
+        purchaseDate: "02/05/2014",
+        sellDate: NULL
+       },
+       2. {
+         stockID: 6,
+         purchasePrice: 85,
+         numberOfShares: 50,
+         purchaseDate: "02/05/2012",
+         sellDate: "05/05/2015",
+         sellprice: 120
+       }
+      },
+    watchlist:{1,3}
   ui: {
     loading: true/false,
     purchasePending: true/false
@@ -61,5 +56,6 @@
     sale: ["not enough shares to sell"]
       },
   session: { currentUserId: 25}
-}
-```
+
+`
+``
