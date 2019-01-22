@@ -1,8 +1,7 @@
 #
 Sample State
 
-  ``
-`js
+  ```js
 {
   entities: {
     stocks:{
