@@ -6,19 +6,16 @@
     stocks:{
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
         NASDAQcode: "APPL",
         companyName: "Apple"
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
         NASDAQcode: "AMZN",
         companyName: "Amazon"
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
         NASDAQcode: "MSFT",
         companyName: "Microsoft"
       }
