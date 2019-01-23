@@ -17,7 +17,7 @@ RobinUblind is a Robinhood clone which allows users to monitor the stock market,
   + Users can view a list of stock related news
 
 ### 4. Asset/Stock Detail(1/28/2019, 2 days)
-  + Users can view stock price, which is fetched through API from alphavantage.co
+  + Users can view stock price, which is fetched through API from IEX (it has a Ruby Gem!)
   + Users can see a chart of the stocks price, by day, month or year
   + Users can view the groups stocks belong to
   + Users can view details of the company such as market cap or CEO
