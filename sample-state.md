@@ -55,5 +55,5 @@ Sample State
     sale: ["not enough shares to sell"]
       },
   session: { currentUserId: 25}
-
+}
 ```
