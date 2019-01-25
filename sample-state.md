@@ -51,7 +51,7 @@ Sample State
          }
         }
   ui: {
-    loading: true/false,
+    loaded: true/false,
     purchasePending: true/false
       },
   errors: {
