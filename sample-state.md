@@ -44,7 +44,7 @@ Sample State
        }
       },
     watchlist:{1,3},
-  news: { 
+    news: { 
       1: {
          title: "Tesla lays off 200 employees"
           summery: "..."
