@@ -43,7 +43,13 @@ Sample State
          sellprice: 120
        }
       },
-    watchlist:{1,3}
+    watchlist:{1,3},
+  news: { 
+      1: {
+         title: "Tesla lays off 200 employees"
+          summery: "..."
+         }
+        }
   ui: {
     loading: true/false,
     purchasePending: true/false
