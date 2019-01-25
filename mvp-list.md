@@ -23,13 +23,14 @@ RobinUblind is a Robinhood clone which allows users to monitor the stock market,
   + Users can view details of the company such as market cap or CEO
   + Users can View news related to the stock
 
-### 5. Watchlist(1/30/2019, 1 days)
+### 5. Watchlist (1/30/2019, 1 days)
   + Users can create a watchlist and add stocks to the list
 
-### 6.Asset/Stock Search (1/31/2019, 2 days)
+### 6.Asset/Stock Search + transactions (1/31/2019, 2 days)
   + Users can look up a stock by their NASDAQ code 
   + Users can look up a stock by company name
   + Users can view stocks grouped by certain categories
+  + Users can purchase stock and view purchase history
 
 
 ### 7. Production README (2/2/2019, 0.5 days)
