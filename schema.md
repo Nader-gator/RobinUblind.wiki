@@ -21,8 +21,6 @@
 | `id`              | integer   | not null, primary key          |
 | `NASDAQ_code`     | string    | not null, indexed              |
 | `company_name`    | string    | not null, indexed              |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
 
 + index on `NASDAQ_code, unique: true`
 + index on `company_name, unique: true`
