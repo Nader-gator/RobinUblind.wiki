@@ -51,7 +51,9 @@ Sample State
          }
         }
   ui: {
-    loaded: true/false,
+    loading: {
+               newsLoading: true,
+             }
     purchasePending: true/false
       },
   errors: {
