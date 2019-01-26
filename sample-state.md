@@ -56,6 +56,12 @@ Sample State
              }
     purchasePending: true/false
       },
+    searchedStocks: 
+        {
+           {company_name: apple,
+            nasdaq_code: AAPL
+        }
+        }
   errors: {
     login: [
       "Incorrect username/password combination"],
