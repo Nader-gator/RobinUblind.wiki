@@ -39,18 +39,18 @@
 + index on `user_id`
 + index on `stock_id`
 
-## `purchase_history`
+## `transactions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `type` .             | string    | not null, buy/sell             |
+| `type`               | string    | not null, buy/sell             |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `stock_id`           | integer   | not null, indexed, foreign key |
 | `purchase_price`     | integer   |                                |
 | `sale_price`         | integer   |                                |
 | `sold_date`          | datetime  |                                |
 | `purchase_date`      | datetime  |                                |
-| `number_of_shares`   | integer   | not null                       |
+| `amount`             | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
