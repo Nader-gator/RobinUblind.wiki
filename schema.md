@@ -46,10 +46,10 @@
 | `type`               | string    | not null, buy/sell             |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `stock_id`           | integer   | not null, indexed, foreign key |
-| `purchase_price`     | integer   |                                |
-| `sale_price`         | integer   |                                |
-| `sold_date`          | datetime  |                                |
-| `purchase_date`      | datetime  |                                |
+| `price`              | integer   | not null                       |
+| `day`                | integer   | not null                       |
+| `month`              | integer   | not null                       |
+| `year`               | integer   | not null                       |
 | `amount`             | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
