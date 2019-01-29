@@ -43,7 +43,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `type`               | string    | not null, buy/sell             |
+| `category`           | string    | not null, buy/sell             |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `stock_id`           | integer   | not null, indexed, foreign key |
 | `price`              | integer   | not null                       |
