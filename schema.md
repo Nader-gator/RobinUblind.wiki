@@ -47,9 +47,7 @@
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `stock_id`           | integer   | not null, indexed, foreign key |
 | `price`              | integer   | not null                       |
-| `day`                | integer   | not null                       |
-| `month`              | integer   | not null                       |
-| `year`               | integer   | not null                       |
+| `date`               | datetime  | not null                       |
 | `amount`             | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
