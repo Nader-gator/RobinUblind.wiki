@@ -49,6 +49,7 @@
 | `price`              | integer   | not null                       |
 | `date`               | datetime  | not null                       |
 | `amount`             | integer   | not null                       |
+| `bankroll`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
