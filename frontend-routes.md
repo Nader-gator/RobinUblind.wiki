@@ -15,7 +15,7 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/stocks/NASDAQCode`
++ `/:NASDAQCode`
   + `priceChart`
   + `purchaseForm`
   + `newsFeed`
